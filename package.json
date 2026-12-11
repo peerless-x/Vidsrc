@@ -1,16 +1,22 @@
 {
   "name": "vidsrc",
   "version": "1.0.0",
-  "description": "",
-  "main": "vidsrc.js",
+  "description": "Vidsrc stream URL scraper and CAPTCHA solver for Cloudflare Workers",
+  "main": "src/worker.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node vidsrc.js",
+    "test": "node vidsrc.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
   },
-  "keywords": [],
+  "keywords": [
+    "vidsrc",
+    "cloudflare-worker",
+    "chacha20",
+    "wasm",
+    "captcha"
+  ],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "sharp": "^0.35.6"
-  }
+  "license": "ISC"
 }
